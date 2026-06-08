@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Data атрибуты</title>
+</head>
+<body>
+    <h1>Задания по data-атрибутам</h1>
+
+    <h2>Задание 1: Изменение цвета при клике</h2>
+    <ul id="colorList">
+        <li data-color="red">Элемент 1 (красный)</li>
+        <li data-color="blue">Элемент 2 (синий)</li>
+        <li data-color="green">Элемент 3 (зелёный)</li>
+    </ul>
+
+    <h2>Задание 2: Фильтрация товаров</h2>
+    <label for="categorySelect">Выберите категорию:</label>
+    <select id="categorySelect">
+        <option value="all">Все товары</option>
+        <option value="electronics">Электроника</option>
+        <option value="clothing">Одежда</option>
+    </select>
+
+    <div id="productsContainer">
+        <div class="product" data-category="electronics">Телевизор</div>
+        <div class="product" data-category="clothing">Куртка</div>
+        <div class="product" data-category="electronics">Смартфон</div>
+        <div class="product" data-category="clothing">Штаны</div>
+    </div>
+
+    <h2>Задание 3: Показ подробной информации</h2>
+    <div id="itemsContainer">
+        <div class="item">
+            Название товара 1
+            <button data-details="Дополнительные характеристики товара 1">Показать информацию</button>
+        </div>
+        <div class="item">
+            Название товара 2
+            <button data-details="Дополнительные характеристики товара 2">Показать информацию</button>
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
